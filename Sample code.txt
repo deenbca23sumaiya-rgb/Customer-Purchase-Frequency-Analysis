@@ -1,0 +1,81 @@
+import pandas as pd
+purchase_frequency
+#Top customers
+top_customers = purchase_frequency.sort_values(
+    by='purchase_count',
+    ascending=False
+)
+top_customers
+
+#Visualization
+import matplotlib.pyplot as plt
+plt.figure(figsize=(10,5))
+plt.bar(
+    purchase_frequency['CustomerID'],
+    purchase_frequency['purchase_count']
+)
+plt.xlabel('Customer ID')
+plt.ylabel('Number of Purchases')
+plt.title('Customer Purchase Frequency')
+plt.show()
+category_analysis = (
+    df.groupby('ProductCategory')
+      .size()
+      .reset_index(name='total_purchases')
+)
+category_analysis
+customer_spending = (
+    df.groupby('CustomerID')['PurchaseAmount']
+      .sum()
+      .reset_index(name='total_spent')
+)
+customer_spending
+purchase_count = (
+    df.groupby('CustomerID')
+      .size()
+      .reset_index(name='purchase_count')
+)
+purchase_count
+purchase_count['customer_type'] = purchase_count['purchase_count'].apply(
+    lambda x: 'Repeat Customer' if x > 1 else 'One-Time Customer'
+)
+purchase_count
+customer_type_count = (
+    purchase_count['customer_type']
+    .value_counts()
+    .reset_index()
+)
+customer_type_count.columns = ['customer_type', 'count']
+customer_type_count
+
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(6,4))
+plt.bar(
+    customer_type_count['customer_type'],
+    customer_type_count['count']
+)
+plt.xlabel('Customer Type')
+plt.ylabel('Number of Customers')
+plt.title('Repeat vs One-Time Customers')
+plt.show()
+
+total_revenue = df['PurchaseAmount'].sum()
+total_revenue
+
+average_order_value = df['PurchaseAmount'].mean()
+average_order_value
+
+top_spenders = (
+    df.groupby('CustomerID')['PurchaseAmount']
+      .sum()
+      .reset_index(name='total_spent')
+      .sort_values(by='total_spent', ascending=False)
+)
+top_spenders.head()
+category_revenue = (
+    df.groupby('ProductCategory')['PurchaseAmount']
+      .sum()
+      .reset_index(name='total_revenue')
+)
+category_revenue
