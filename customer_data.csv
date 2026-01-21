@@ -1,0 +1,121 @@
+CustomerID,CustomerName,PurchaseDate,PurchaseAmount,ProductCategory
+C001,Ravi,5/1/2024,1200,Electronics
+C002,Suresh,6/1/2024,850,Clothing
+C003,Anita,7/1/2024,450,Groceries
+C004,Karthik,8/1/2024,2200,Electronics
+C005,Priya,9/1/2024,300,Groceries
+C006,Manoj,10/1/2024,950,Clothing
+C007,Divya,11/1/2024,1500,Home Appliances
+C008,Arun,12/1/2024,700,Groceries
+C009,Meena,13/1/2024,1800,Electronics
+C010,Vijay,14/1/2024,400,Groceries
+C011,Sneha,15/1/2024,1100,Clothing
+C012,Rahul,16/1/2024,2500,Electronics
+C013,Neha,17/1/2024,600,Groceries
+C014,Ajith,18/1/2024,1300,Home Appliances
+C015,Pooja,19/1/2024,900,Clothing
+C016,Sanjay,20/1/2024,2100,Electronics
+C017,Kavya,21/1/2024,350,Groceries
+C018,Deepak,22/1/2024,1600,Electronics
+C019,Nisha,23/1/2024,800,Clothing
+C020,Ramesh,24/1/2024,500,Groceries
+C021,Akash,25/1/2024,1900,Electronics
+C022,Latha,26/1/2024,650,Groceries
+C023,Prakash,27/1/2024,1400,Home Appliances
+C024,Shalini,28/1/2024,900,Clothing
+C025,Varun,29/1/2024,2300,Electronics
+C026,Keerthi,30/1/2024,300,Groceries
+C027,Surya,1/2/2024,1700,Electronics
+C028,Aishwarya,2/2/2024,750,Clothing
+C029,Bala,3/2/2024,400,Groceries
+C030,Swathi,4/2/2024,1250,Home Appliances
+C031,Gokul,5/2/2024,2000,Electronics
+C032,Harini,6/2/2024,600,Groceries
+C033,Kiran,7/2/2024,950,Clothing
+C034,Revathi,8/2/2024,1450,Electronics
+C035,Naveen,9/2/2024,500,Groceries
+C036,Janani,10/2/2024,1100,Clothing
+C037,Madhan,11/2/2024,2400,Electronics
+C038,Sindhu,12/2/2024,350,Groceries
+C039,Pranav,13/2/2024,1600,Home Appliances
+C040,Uma,14/2/2024,850,Clothing
+C041,Rohit,15/2/2024,2100,Electronics
+C042,Padma,16/2/2024,450,Groceries
+C043,Sathish,17/2/2024,1300,Clothing
+C044,Anu,18/2/2024,1750,Electronics
+C045,Murali,19/2/2024,600,Groceries
+C046,Lavanya,20/2/2024,900,Clothing
+C047,Yogesh,21/2/2024,2200,Electronics
+C048,Radha,22/2/2024,300,Groceries
+C049,Kishore,23/2/2024,1500,Home Appliances
+C050,Shyam,24/2/2024,800,Clothing
+C051,Aarthi,25/2/2024,1900,Electronics
+C052,Naresh,26/2/2024,550,Groceries
+C053,Monica,27/2/2024,1000,Clothing
+C054,Sekar,28/2/2024,2300,Electronics
+C055,Pavithra,29/2/2024,400,Groceries
+C056,Arvind,1/3/2024,1600,Electronics
+C057,Sowmya,2/3/2024,700,Clothing
+C058,Krishna,3/3/2024,1200,Home Appliances
+C059,Geetha,4/3/2024,500,Groceries
+C060,Tharun,5/3/2024,2000,Electronics
+C061,Maya,6/3/2024,650,Groceries
+C062,Ajay,7/3/2024,950,Clothing
+C063,Rekha,8/3/2024,1800,Electronics
+C064,Imran,9/3/2024,350,Groceries
+C065,Pankaj,10/3/2024,1400,Home Appliances
+C066,Sonali,11/3/2024,850,Clothing
+C067,Nitin,12/3/2024,2200,Electronics
+C068,Preethi,13/3/2024,400,Groceries
+C069,Harsha,14/3/2024,1550,Electronics
+C070,Sudha,15/3/2024,750,Clothing
+C071,Rajesh,16/3/2024,2100,Electronics
+C072,Kanchana,17/3/2024,300,Groceries
+C073,Srikanth,18/3/2024,1300,Home Appliances
+C074,Nandhini,19/3/2024,900,Clothing
+C075,Vinoth,20/3/2024,2400,Electronics
+C076,Anjali,21/3/2024,500,Groceries
+C077,Suresh,22/3/2024,1600,Electronics
+C078,Pallavi,23/3/2024,800,Clothing
+C079,Kunal,24/3/2024,1200,Home Appliances
+C080,Megha,25/3/2024,600,Groceries
+C081,Rajat,26/3/2024,2000,Electronics
+C082,Shobha,27/3/2024,450,Groceries
+C083,Amit,28/3/2024,1000,Clothing
+C084,Farah,29/3/2024,1700,Electronics
+C085,Manisha,30/3/2024,350,Groceries
+C086,Rakesh,31/3/2024,1400,Home Appliances
+C087,Tanya,1/4/2024,900,Clothing
+C088,Dev,2/4/2024,2300,Electronics
+C089,Neelam,3/4/2024,500,Groceries
+C090,Sachin,4/4/2024,1600,Electronics
+C091,Priyesh,5/4/2024,700,Clothing
+C092,Sunita,6/4/2024,1200,Home Appliances
+C093,Rohini,7/4/2024,400,Groceries
+C094,Vikas,8/4/2024,2100,Electronics
+C095,Pinky,9/4/2024,850,Clothing
+C096,Alok,10/4/2024,1900,Electronics
+C097,Shreya,11/4/2024,300,Groceries
+C098,Mohit,12/4/2024,1500,Home Appliances
+C099,Isha,13/4/2024,900,Clothing
+C100,Abhishek,14/4/2024,2500,Electronics
+C101,Kamal,15/4/2024,600,Groceries
+C102,Ritu,16/4/2024,1100,Clothing
+C103,Sameer,17/4/2024,1800,Electronics
+C104,Pallav,18/4/2024,450,Groceries
+C105,Neethu,19/4/2024,1300,Home Appliances
+C106,Rajan,20/4/2024,800,Clothing
+C107,Smita,21/4/2024,2200,Electronics
+C108,Arthi,22/4/2024,350,Groceries
+C109,Praveen,23/4/2024,1600,Electronics
+C110,Lakshmi,24/4/2024,700,Clothing
+C111,Siddharth,25/4/2024,1200,Home Appliances
+C112,Renu,26/4/2024,500,Groceries
+C113,Ajmal,27/4/2024,2000,Electronics
+C114,Keerthana,28/4/2024,850,Clothing
+C115,Suman,29/4/2024,1700,Electronics
+C116,Prianka,30/4/2024,300,Groceries
+C117,Rahman,1/5/2024,1400,Home Appliances
+C118,Sangeetha,2/5/2024,900,Clothing
+C119,Manikandan,3/5/2024,2300,Electronics
+C120,Anupama,4/5/2024,450,Groceries
